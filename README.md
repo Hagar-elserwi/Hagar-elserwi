@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Hagar Elserwi 👋
 
-<!--
-**Hagar-elserwi/Hagar-elserwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I’m a **Computer Systems Engineering student** who thrives on the challenge of learning across the full technical stack. I don't believe in sticking to one lane; I love exploring how complex systems fit together—whether that's orchestrating cloud infrastructure or fine-tuning neural networks.
 
-Here are some ideas to get you started:
+## 🧠 My Learning Philosophy
+I am a builder by nature. My journey is fueled by a "learn by doing" mindset. I’ve spent my time diving deep into:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Cloud Architecture:** Building scalable environments and understanding how to keep systems robust.
+* **Machine Learning:** Experimenting with diverse models to turn raw data into actionable insights.
+* **System Design:** Bridging the gap between software and hardware to understand the "why" behind the code.
+
+## 🛠️ Tech Stack
+- **Languages:** Python, C++, Assembly (8086)
+- **Cloud:** Cloudflare
+- **ML:** TensorFlow, Scikit-learn
